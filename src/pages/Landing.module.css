@@ -1,0 +1,80 @@
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--color-accent);
+  margin-bottom: 0.75rem;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.themeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 2rem 0 1.5rem;
+}
+
+.themeCard {
+  background: var(--color-surface);
+  border: 0.5px solid var(--color-border);
+  border-radius: 16px;
+  padding: 1.25rem 1rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+  width: 100%;
+}
+
+.themeCard:hover {
+  border-color: rgba(255,255,255,0.2);
+}
+
+.themeCard.selected {
+  border: 2px solid var(--color-accent);
+  background: var(--color-accent-dim);
+}
+
+.themeName {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.themeDesc {
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.startBtn {
+  width: 100%;
+  padding: 14px;
+  background: transparent;
+  border: 0.5px solid var(--color-border);
+  border-radius: 10px;
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.startBtn:hover:not(:disabled) {
+  background: var(--color-surface);
+}
+
+.startBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
